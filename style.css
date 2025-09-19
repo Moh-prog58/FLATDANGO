@@ -1,0 +1,82 @@
+/* App layout */
+#app {
+  display: flex;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+/* Sidebar (movie list) */
+#sidebar {
+  width: 25%;
+  background: #1a1a1a;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+#sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ff4d6d;
+  padding-bottom: 5px;
+}
+
+#films {
+  list-style: none;
+  padding: 0;
+}
+
+#films li {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+#films li:hover {
+  background: #ff4d6d;
+  color: white;
+}
+
+/* Movie details area */
+#movie-details {
+  flex: 1;
+  padding: 30px;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  overflow-y: auto;
+}
+
+/* Poster + info side by side */
+.movie-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+#poster {
+  max-width: 280px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.movie-info {
+  max-width: 600px;
+}
+
+#buy-ticket {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #ff4d6d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#buy-ticket:hover {
+  background: #ff3355;
+}
